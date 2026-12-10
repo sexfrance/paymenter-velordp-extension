@@ -1,0 +1,36 @@
+{
+    "name": "velordp/paymenter-velordp-extension",
+    "description": "Paymenter server extension for reselling VeloRDP KVM VPS, LXC containers and Premium VDS from your own Paymenter.",
+    "type": "project",
+    "license": "MIT",
+    "keywords": ["paymenter", "paymenter-extension", "billing", "vps", "reseller", "kvm", "lxc", "proxmox", "velordp"],
+    "homepage": "https://velordp.cloud",
+    "authors": [
+        {"name": "VeloRDP", "homepage": "https://velordp.cloud"}
+    ],
+    "require": {
+        "php": ">=8.2",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Paymenter\\Extensions\\": "extensions/",
+            "Paymenter\\Extensions\\Servers\\VeloRDP\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "8.2.0"
+        },
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse --no-progress --memory-limit=1G",
+        "lint": "find extensions tests -name '*.php' -print0 | xargs -0 -n1 php -l"
+    }
+}

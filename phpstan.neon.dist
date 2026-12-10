@@ -1,0 +1,15 @@
+parameters:
+    level: 5
+    phpVersion: 80200
+    # The extension checks what Paymenter and the API hand it at run time,
+    # whatever the PHPDoc says the shape should be.
+    treatPhpDocTypesAsCertain: false
+    paths:
+        - extensions/Servers/VeloRDP
+        - tests
+    excludePaths:
+        - extensions/Servers/VeloRDP/resources/*
+    # Paymenter and Laravel are not installed here: these stubs declare the
+    # few classes and functions the extension uses. Never loaded at run time.
+    scanFiles:
+        - stubs/paymenter.php

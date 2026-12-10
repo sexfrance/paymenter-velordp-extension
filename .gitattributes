@@ -1,0 +1,15 @@
+# LF everywhere, so files copied to a Linux Paymenter host are unchanged.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+
+# Kept out of "Download ZIP" release archives: only the extension ships.
+/.github export-ignore
+/tests export-ignore
+/stubs export-ignore
+/.editorconfig export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/composer.json export-ignore
+/phpunit.xml.dist export-ignore
+/phpstan.neon.dist export-ignore
