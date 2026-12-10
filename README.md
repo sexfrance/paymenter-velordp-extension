@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" alt="Paymenter extension: Resell VeloRDP VPS from your own Paymenter" width="100%"></p>
+
 # VeloRDP extension for Paymenter: resell KVM VPS, LXC and VDS
 
 A free, open-source [Paymenter](https://paymenter.org) server extension for
@@ -172,6 +174,8 @@ composer test      # PHPUnit: request building, signatures, order mapping, terms
 composer analyse   # PHPStan level 5 (Paymenter and Laravel are stubbed in stubs/paymenter.php)
 composer lint      # php -l on every file
 ```
+
+<p align="center"><img src="assets/demo.png" alt="paymenter-velordp-extension example" width="90%"></p>
 
 CI runs `php -l` and PHPUnit on PHP 8.2, 8.3 and 8.4, and PHPStan.
 
